@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- ===== PRIMARY SEO (edit the domain once you deploy) ===== -->
+<title>Syed Owais Hassan — Cloud Architect & Full-Stack Engineer</title>
+<meta name="description" content="Syed Owais Hassan is a cloud architect and full-stack engineer who designs AWS SaaS platforms for warehousing, logistics, 3PL and cold-chain operations. Builder of QueryTel Platform.">
+<meta name="author" content="Syed Owais Hassan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ramzey1234.github.io/">
+
+<!-- ===== Open Graph (LinkedIn / Facebook / iMessage previews) ===== -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Syed Owais Hassan — Cloud Architect & Full-Stack Engineer">
+<meta property="og:description" content="AWS cloud architect building SaaS for warehousing, logistics and cold-chain operations. Builder of QueryTel Platform.">
+<meta property="og:url" content="https://ramzey1234.github.io/">
+<meta property="og:site_name" content="Syed Owais Hassan">
+<meta property="profile:first_name" content="Syed Owais">
+<meta property="profile:last_name" content="Hassan">
+
+<!-- ===== Twitter / X card ===== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Syed Owais Hassan — Cloud Architect & Full-Stack Engineer">
+<meta name="twitter:description" content="AWS cloud architect building SaaS for warehousing, logistics and cold-chain operations.">
+<meta name="twitter:creator" content="@Owaishassan00">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+
+<!-- ===== STRUCTURED DATA — this is what tells Google/AI exactly who you are ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Syed Owais Hassan",
+  "alternateName": "Owais Hassan",
+  "jobTitle": "Cloud Architect & Full-Stack Engineer",
+  "description": "Cloud architect and full-stack engineer specializing in AWS infrastructure and SaaS for warehousing, logistics, 3PL and cold-chain operations.",
+  "url": "https://ramzey1234.github.io/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+  "knowsAbout": [
+    "Amazon Web Services", "Cloud Architecture", "Serverless", "Warehouse Management Systems",
+    "Logistics Technology", "Cold Chain", "SaaS", ".NET", "ASP.NET Core", "DevOps",
+    "CI/CD", "Docker", "Infrastructure as Code", "SignalR", "Multi-tenant Architecture"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/syedowaishassan",
+    "https://www.youtube.com/channel/UCYDwSg4jdJVZbRUiDx0YgPg",
+    "https://x.com/Owaishassan00",
+    "https://github.com/Ramzey1234"
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#0a1324; --bg-2:#0f1b30; --card:#12213b; --line:#1e2f4d;
+    --fg:#eaf0fa; --muted:#9db0cc; --teal:#2dd4bf; --amber:#f5b301; --accent:#2dd4bf;
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Poppins",system-ui,sans-serif; line-height:1.15; margin:0; text-wrap:balance}
+  a{color:var(--teal); text-decoration:none}
+  .wrap{max-width:1040px; margin:0 auto; padding-left:max(20px,env(safe-area-inset-left)); padding-right:max(20px,env(safe-area-inset-right))}
+  section{padding-block:72px}
+  .eyebrow{font-family:"Poppins"; text-transform:uppercase; letter-spacing:.14em; font-size:.74rem; font-weight:700; color:var(--amber); margin:0 0 14px}
+
+  /* NAV */
+  nav{position:sticky; top:0; z-index:20; background:rgba(10,19,36,.82); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; padding-block:14px}
+  .logo{font-family:"Poppins"; font-weight:800; font-size:1.05rem; color:var(--fg)}
+  .logo span{color:var(--teal)}
+  .navlinks{display:flex; gap:26px; font-size:.92rem; font-weight:500}
+  .navlinks a{color:var(--muted)} .navlinks a:hover{color:var(--fg)}
+  @media(max-width:640px){.navlinks{display:none}}
+
+  /* HERO */
+  .hero{padding-block:96px 80px; background:
+    radial-gradient(900px 420px at 80% -10%, rgba(45,212,191,.14), transparent 60%),
+    radial-gradient(700px 400px at 0% 10%, rgba(245,179,1,.08), transparent 55%)}
+  .hero h1{font-size:clamp(2.3rem,6vw,4rem); font-weight:800; letter-spacing:-.02em}
+  .hero .role{font-family:"Poppins"; font-weight:600; font-size:clamp(1.1rem,2.6vw,1.5rem); color:var(--teal); margin-top:10px}
+  .hero p.lead{font-size:1.12rem; color:var(--muted); max-width:62ch; margin:22px 0 0}
+  .loc{display:inline-flex; align-items:center; gap:8px; margin-top:20px; color:var(--muted); font-size:.95rem}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(45,212,191,.18)}
+  .cta{display:flex; flex-wrap:wrap; gap:14px; margin-top:34px}
+  .btn{display:inline-flex; align-items:center; gap:9px; font-family:"Poppins"; font-weight:600; font-size:.96rem; padding:13px 22px; border-radius:11px; border:1px solid transparent}
+  .btn.primary{background:var(--teal); color:#042020} .btn.primary:hover{filter:brightness(1.08)}
+  .btn.ghost{border-color:var(--line); color:var(--fg)} .btn.ghost:hover{border-color:var(--teal); color:var(--teal)}
+
+  /* ABOUT */
+  .about p{font-size:1.08rem; color:#cdd8ea; max-width:72ch} .about p+p{margin-top:18px}
+
+  /* EXPERTISE */
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin-top:12px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:26px 24px}
+  .card h3{font-size:1.12rem; font-weight:700; margin-bottom:10px}
+  .card .ic{font-size:1.5rem; margin-bottom:12px; display:block}
+  .card p{color:var(--muted); font-size:.96rem; margin:0}
+  .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .tags span{font-size:.78rem; color:var(--teal); background:rgba(45,212,191,.1); border:1px solid rgba(45,212,191,.2); padding:4px 10px; border-radius:20px}
+
+  /* WORK */
+  .work{background:var(--bg-2); border-block:1px solid var(--line)}
+  .proj{border-left:2px solid var(--teal); padding:4px 0 4px 22px; margin-bottom:30px}
+  .proj h3{font-size:1.2rem; font-weight:700}
+  .proj .kicker{font-family:"Poppins"; font-size:.78rem; text-transform:uppercase; letter-spacing:.1em; color:var(--amber); font-weight:700; margin-bottom:6px}
+  .proj p{color:var(--muted); margin:8px 0 0; max-width:70ch}
+
+  /* CONTACT */
+  .contact{text-align:center}
+  .contact h2{font-size:clamp(1.8rem,4vw,2.6rem); font-weight:800}
+  .contact p{color:var(--muted); max-width:52ch; margin:16px auto 0; font-size:1.08rem}
+  .socials{display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-top:34px}
+  .social{display:inline-flex; align-items:center; gap:9px; padding:13px 20px; border:1px solid var(--line); border-radius:11px; color:var(--fg); font-weight:600; font-family:"Poppins"; font-size:.94rem}
+  .social:hover{border-color:var(--teal); color:var(--teal); transform:translateY(-2px)} .social{transition:.18s}
+
+  footer{border-top:1px solid var(--line); padding-block:30px; text-align:center; color:var(--muted); font-size:.88rem}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <div class="logo">Syed Owais <span>Hassan</span></div>
+  <div class="navlinks">
+    <a href="#about">About</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Syed Owais Hassan</h1>
+  <div class="role">Cloud Architect &amp; Full-Stack Engineer</div>
+  <p class="lead">I design and ship AWS cloud platforms and SaaS products for warehousing, logistics, 3PL and cold-chain operations — turning messy warehouse and document workflows into reliable, multi-tenant software.</p>
+  <div class="loc"><span class="dot"></span> Karachi, Pakistan · Working with teams worldwide</div>
+  <div class="cta">
+    <a class="btn primary" href="https://www.linkedin.com/in/syedowaishassan" target="_blank" rel="noopener">Connect on LinkedIn →</a>
+    <a class="btn ghost" href="https://www.youtube.com/channel/UCYDwSg4jdJVZbRUiDx0YgPg" target="_blank" rel="noopener">Watch my videos</a>
+  </div>
+</div></header>
+
+<section id="about" class="about"><div class="wrap">
+  <p class="eyebrow">About</p>
+  <h2 style="font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:700;margin-bottom:22px">Cloud infrastructure, built for operations that can't go down.</h2>
+  <p>I'm a cloud architect and full-stack engineer focused on the unglamorous systems that keep warehouses, logistics providers and cold-storage operators running — label printing, document generation, scheduled reporting, real-time floor dispatch, and the AWS infrastructure underneath it all.</p>
+  <p>I build on AWS end-to-end: multi-tenant architecture, serverless, networking, IAM, CI/CD and observability — paired with .NET 8 and ASP.NET Core on the application side. I'm also the builder of <strong>QueryTel Platform</strong>, a cloud-based warehouse document-automation and reporting product. Alongside client work, I publish cloud, DevOps and backend engineering content for developers.</p>
+</div></section>
+
+<section id="expertise"><div class="wrap">
+  <p class="eyebrow">What I do</p>
+  <h2 style="font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:700;margin-bottom:8px">Expertise</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="ic">☁️</span>
+      <h3>AWS Cloud Architecture</h3>
+      <p>Multi-tenant SaaS, serverless, VPC networking, IAM, cost optimization and production-grade reliability.</p>
+      <div class="tags"><span>AWS</span><span>Serverless</span><span>Multi-tenant</span></div>
+    </div>
+    <div class="card">
+      <span class="ic">📦</span>
+      <h3>Warehouse &amp; Logistics Tech</h3>
+      <p>WMS integrations, ZPL label printing to Zebra, BOL and document generation, scheduled reporting and real-time ops boards.</p>
+      <div class="tags"><span>WMS</span><span>Logistics</span><span>Cold chain</span></div>
+    </div>
+    <div class="card">
+      <span class="ic">⚙️</span>
+      <h3>Full-Stack Engineering</h3>
+      <p>.NET 8 and ASP.NET Core APIs, SignalR real-time, customer portals with MFA, and clean, maintainable backends.</p>
+      <div class="tags"><span>.NET 8</span><span>ASP.NET Core</span><span>SignalR</span></div>
+    </div>
+    <div class="card">
+      <span class="ic">🚀</span>
+      <h3>DevOps &amp; Reliability</h3>
+      <p>CI/CD pipelines, Docker, infrastructure as code and observability — so deployments are boring and systems stay up.</p>
+      <div class="tags"><span>CI/CD</span><span>Docker</span><span>IaC</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="work" class="work"><div class="wrap">
+  <p class="eyebrow">Selected work</p>
+  <h2 style="font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:700;margin-bottom:30px">Things I've built</h2>
+
+  <div class="proj">
+    <div class="kicker">SaaS Product · AWS</div>
+    <h3>QueryTel Platform</h3>
+    <p>A cloud warehouse document-automation and reporting platform on AWS: ZPL label printing to Zebra printers, BOL and document generation, scheduled reporting, email delivery, and a multi-tenant customer portal with MFA and an operations dashboard.</p>
+  </div>
+
+  <div class="proj">
+    <div class="kicker">Real-time Systems</div>
+    <h3>Warehouse Floor &amp; Task-Dispatch Board</h3>
+    <p>A real-time task-assignment and floor-display system for warehouse operations, built with ASP.NET Core 8 and SignalR — live task boards on the warehouse floor, deployed to production.</p>
+  </div>
+
+  <div class="proj">
+    <div class="kicker">Enterprise Software</div>
+    <h3>Complaint &amp; Ticketing Platform</h3>
+    <p>A complaint and ticketing system for distributed branch networks, letting locations register issues and track resolution through a structured workflow.</p>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <p class="eyebrow">Get in touch</p>
+  <h2>Let's build something reliable.</h2>
+  <p>Open to cloud infrastructure projects, SaaS builds and engineering collaboration. The fastest way to reach me is LinkedIn.</p>
+  <div class="socials">
+    <a class="social" href="https://www.linkedin.com/in/syedowaishassan" target="_blank" rel="noopener">in · LinkedIn</a>
+    <a class="social" href="https://www.youtube.com/channel/UCYDwSg4jdJVZbRUiDx0YgPg" target="_blank" rel="noopener">▶ YouTube</a>
+    <a class="social" href="https://x.com/Owaishassan00" target="_blank" rel="noopener">𝕏 · @Owaishassan00</a>
+    <a class="social" href="https://github.com/Ramzey1234" target="_blank" rel="noopener">⌥ GitHub</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© <span id="yr"></span> Syed Owais Hassan · Cloud Architect &amp; Full-Stack Engineer · Karachi, Pakistan</div></footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
